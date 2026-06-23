@@ -1,0 +1,32 @@
+dict1={'name':'aditya','batch':['B8','full stack']}
+print(dict1)
+print(dict1['name'])
+print(dict1['batch'])
+print(dict1['batch'][1])
+print(len(dict1))
+
+#nested diictionary
+
+data={1:'raj',2:{'a':'python','b':'css'}}
+print(data[2])
+print(data[2]['a'])
+data['price']=2000
+print(data)
+
+dict1['batch']='full stack'
+print(dict1)
+
+print(dict1.get('name'))
+print(dict1.keys())
+print(dict1.values())
+print(dict1.items())
+dict1.update(data)
+print(dict1)
+dict1.popitem()#remove last item
+print(dict1)
+dict1.pop(2)#remove specific key
+print(dict1)
+d=dict1.copy()
+print(d)
+d.clear()
+print(d)

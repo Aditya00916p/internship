@@ -1,0 +1,53 @@
+  #Polymorphism
+class vehicle:
+    def Display(self):
+        print("This is class vehicle method")
+class Bus(vehicle):
+    def Display(self):
+        super().Display()
+        print("bus is road transport mode vehicle")
+
+b=Bus()
+b.Display()
+
+#Encapsulation
+class parent:
+    def __init__(self):
+        self.__a=10 #Private
+        self._b=15  #Protected 
+    def  Details(self):
+        print("value of b in pparent class is :",self.__a)
+
+class child(parent):
+    def __init__(self):
+        super().__init__()
+    def show(self):
+        pass
+
+obj=child()
+obj.Details()
+obj.show()
+print(obj._b)
+
+#Abstraction
+from abc import ABC,abstractmethod
+class Vehicle(ABC):
+    def __init__(self):
+        self.model_name="creta"
+        self.year=2017
+
+    @abstractmethod
+    def Details(self):
+        pass
+class car(Vehicle):
+    def __init__(self):
+        super().__init__()
+
+    def Details(self):
+        print("model name is :",self.model_name)
+        print("year is :",self.year)
+
+c=car()
+c.Details()
+
+

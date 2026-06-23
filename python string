@@ -1,0 +1,82 @@
+
+#Question 1
+"""name="python programming"
+print(len(name))
+
+#Question 2
+print(name[0])
+print(name[17])
+
+#Question 3
+word=input("enter the word:")
+str1=input("enter the string:")
+if word in str1:
+    print("word is present in string")
+else:
+    print("word is not present in string")
+
+#Question 4
+print(name.upper())
+print(name.lower())
+
+#Question 5
+name="python programming"
+print(name[::-1])
+
+#Question 6
+
+
+str5="java programming"
+print(str5.count('a'))
+print(str5.count('e'))
+print(str5.count('i'))
+print(str5.count('o'))
+print(str5.count('u'))
+
+#Question 7
+checkk=input("enter the string:")
+print(checkk.count('a')
+
+#Questipon 8
+str0=input("enter the string:")
+rev=str0[::-1]
+if str0==rev:
+    print("it is palindrome")
+else:
+    print("it is not palindrome")
+      
+#Question 9
+name="python programming"
+print(name.strip())
+
+
+
+#Question 11
+word="i am a software developer"
+print(word.replace("developer","enginner"))
+
+#Question 12
+string1="hello and welcome to sumago!"
+print(string1.startswith('hello'))
+print(string1.endswith('!'))
+
+#Question 13
+text=input("enter the string")
+digit=""
+for ch in text:
+    if ch.isdigit():
+        digit+=ch
+        print("digit:",digit)
+
+#Question 14
+
+str="project on ecobin"
+print(str.index('on'))"""
+
+#Question 15
+sen="i  am an intern at sumago infotech and i am pursuing my diploma in computer technology "
+print(sen.count('am'))
+print(sen.count('intern'))
+
+#Question 16
+

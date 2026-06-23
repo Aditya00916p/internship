@@ -1,0 +1,115 @@
+#Question 1
+set1={'apple','mango','banana','orange'}
+print(set1)
+
+#Question 2
+set2={'red','green','black','blue','purple'}
+print("the length of elements:",len(set2))
+
+#Question 3
+set3={10,20,30}
+set3.add(40)
+print(set3)
+
+#Question 4
+pr_lang={'python','java',}
+pr_lang.add('C++')
+pr_lang.add('JavaScript')
+print(pr_lang)
+
+#Question 5
+set1={100,200,300,400}
+set1.remove(300)
+print(set1)
+
+#Question 6
+set1={'apple','mango','banana','orange'}
+check=input("enter the  fruit")
+if check in set1:
+    print("mango exist")
+else:
+    print("mango does not exists")
+
+#Question 7
+set5={1,2,3,4,5}
+set5.clear()
+print(set5)
+
+#Question 8
+A={1,2,3,4}
+B={3,4,5,6}
+union_set=A|B 
+print(union_set)
+
+#Question 9
+A={10,20,30,40}
+B={30,40,50,60}
+result=A.intersection(B)
+print(result)
+
+#Questionn 10
+A={1,2,3,4,5}
+B={4,5,6,7}
+result=A-B
+print(result)
+
+#Question 11
+A={1,2,3,4}
+B={3,4,5,6}
+result=A.symmetric_difference(B)
+print(result)
+
+#Question 12
+list1=[10,20,30,10,20,40,50]
+result=set(list1)
+print(result)
+
+#Question 13
+python={'aditya','vijay','yuvraj','om'}
+java={'aditya','naitik','kartik','om'}
+common=python.intersection(java)
+print(common)
+
+#Question 14
+A={1,2}
+B={1,2,3,4,5}
+result=A.issubset(B)
+print(result)
+
+#Question 15
+A={1,2,3,4,5}
+B={2,3}
+result=A.issuperset(B)
+print(result)
+
+#Question 17
+emp1={'coding','presentation','marketing','thinking'}
+emp2={'marketing','accouunting','thinking'}
+common=emp1.intersection(emp2)
+print(common)
+
+#Challenge2
+sen1='i am student from sumago info.tech'
+print(sen1.count('a'))
+print(sen1.count('e'))
+print(sen1.count('i'))
+print(sen1.count('o'))
+print(sen1.count('u'))
+
+#Challenge 3
+sen1={"i am student from sumago info.tech"}
+sen2={"i am a software developer"}
+common=sen1.intersection(sen2)
+print(common)
+
+
+
+
+
+
+
+
+
+
+        
+

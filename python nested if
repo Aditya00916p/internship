@@ -1,0 +1,19 @@
+#menu driven program
+a=18
+b=7
+print("1.addition \n 2.subtraction \n 3.multiplication \n 4.division ")
+choice=int(input("enter your  choice:"))
+if choice==1:
+    print("addition is :",a+b)
+elif choice==2:
+    print("subtraction is :",a-b)
+elif choice==3:
+    print("multiplication is:",a*b)
+elif choice==4:
+    print("division is:",a/b)
+else:
+    print("invalid option ")
+
+#For loop
+
+

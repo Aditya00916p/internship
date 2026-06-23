@@ -1,0 +1,102 @@
+"""# non parametrized Function
+def student():
+    name="aditya"
+    age=18
+    print(f"name is {name}")
+    print(f"age is {age}")
+
+student()  #function call
+
+# parametrized Function
+def student(name,age):
+    print(f"name is {name}")
+    print(f"age is {age}")
+,,
+st,udent('vijay',18)
+
+#positional argument
+student(13,'Ram')
+
+#Keyboard argument
+student(age=16,name='yuvraj')
+
+#Default argument
+def student(name,age=19):
+    print(f"name is {name}")
+    print(f"age is {age}")
+    
+student(name='om',age=12)
+
+#Variable length argument
+def Number(*args):
+    for i in args:
+        print(i)
+
+Number=(1,2,3,4,5,6,7,8,9)
+
+def information(name,*args):
+    print("name is ",name)
+    for i in args:
+        print(i)
+
+
+information ("arnav",45,66,77,88,99)
+
+
+
+def sum_list(list1):
+    return sum(list1)
+num=[1,2,3,4,5,6,7,8,9,10]
+print(sum_list(num))
+
+
+
+
+
+
+def add(*args):
+    sum=0
+    for i in args:
+        sum+=i
+    print("sum is ",sum)
+
+add(1,2,3,4,5,6,7,8,9,10)
+
+#keyword variable length argument
+def student(name,**kwargs):
+    print("name is",name)
+    for k,v in kwargs.items():
+        print(f"{k}==>{v}")
+
+student(name="john",sub1=85,sub2=76)
+
+
+#Lambda function
+add=lambda x,y:x+y
+print(add(10,20))
+
+compare=lambda a,b:a if a>=b else b
+print(compare(50,80))
+
+
+number=int(input("enter the number"))
+e=lambda a:"even" if a%2==0 else "odd"
+print(e(number))
+
+#filter and map functions
+list1=[1,2,3,4,5,6,7,8,9]
+even=lambda x: x%2==0
+even_list=list(filter(even,list1))
+print(even_list)
+
+square=lambda x:x**2
+sqr=list(map(square,list1))
+print(sqr)
+
+#Reduce function
+#returns in single accumulated value
+from functools import reduce
+num=[1,2,3,4]
+result=reduce(lambda x,y:x+y)
+print(reduce)
+"""

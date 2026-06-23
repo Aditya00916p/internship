@@ -1,0 +1,57 @@
+#Question 1
+"""dict1={'Name':'john','Age':25,'city':'mumbai'}
+print(dict1)
+
+#Question 2
+data={'Name':'john','Age':25,'city':'mumbai','course':'python'}
+print(data['Name'])
+print(data['course'])
+
+#Question 3
+data['email']='amit@gmail.com'
+print(data)
+
+#Question 4
+print(data.update({'Age':21}))
+print(data)
+
+#Question 5
+data={'Name':'john','Age':25,'city':'mumbai','course':'python'}
+print(data.popitem())
+print(data)
+
+#Question 6
+print(len(data))
+
+#Question 7
+check=input("enter the  dictionary")
+if 'salary' in check:
+    print("salary exists")
+else:
+    print("salary does not exists")
+
+#Question 8
+
+print(data.keys())
+
+#Question 9
+print(data.values())
+
+#Question 10
+print(data.items())
+
+#Questionn 11
+
+
+#Questionn 12
+stud_marks={65,75,68,91,85}
+print(min(stud_marks))
+print(max(stud_marks))"""
+
+#Question 13
+price={'laptop':70000,'mobile':25000,'speaker':5000}
+total=(sum(price.values()))
+print(total)
+
+
+

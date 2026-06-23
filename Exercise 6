@@ -1,0 +1,182 @@
+"""#Default constructor
+class employee:
+    def __init__(self):
+        self.name="aditya"
+        self.salary=30000
+    def display(self):
+        print("Employee name is :",self.name)
+        print("Employee salary is :",self.salary)
+
+emp=employee()#Object created
+emp.display()
+
+class student:
+    def __init__(self):
+        self.name="vijay"
+        self.age=18
+        self.name=input("Enter the name: ")
+        self.age=int(input("Enter the age: "))
+    def show(self):
+        print("name is :",self.name)
+        print("age is ",self.age)
+
+stud=student()
+stud.show()
+
+
+#Parametrized constructor
+class employee:
+    def __init__(self,name,sal):
+        self.name=name
+        self.sal=sal
+    def show(self):
+        print("name is :",self.name)
+        print("salary is :",self.sal)
+
+emp=employee("pratik",100000)
+emp.show()
+
+#Inheritence
+#Single inheritence
+class animal:
+    def __init__(self):
+        self.name=" "
+    def show(self):
+        print(f"animal name is {self.name}")
+
+class cat(animal):
+    def make_sound(self):
+        return "cat sound is meow"
+    
+c=cat()
+c.name="cat"
+print(c.name)
+print(c.make_sound())
+
+#Multiple inheritence
+class Father:
+    def __init__(self):
+        self.fname="abc"
+    def father(self):
+        print(f"father name is :{self.fname}")
+        
+class Mother:
+    def __init__(self):
+        self.mname="pqr"
+    def mother(self):
+        print(f"father name is :{self.mname}")
+
+class Child(Father,Mother):
+    def __init__(self):
+        Father.__init__(self)
+        Mother.__init__(self)
+        self.name="efg"
+    def child(self):
+        print(f"child name is :{self.name}")
+    
+c=Child()
+c.Father()
+c.Mother()
+c.Child()
+
+#Multilevel Inheritence
+class Grandfather:
+    def __init__(self):
+        self.gname="abc"
+    def father(self):
+        print(f"father name is :{self.fname}")
+
+class Father(Grandfather):
+    def __init__(self):
+        Grandfather.__init__(self)
+        self.fname="xyz"
+    def father(self):
+        print(f"father name is :{self.fname}")
+
+class Child(Father):
+    def __init__(self):
+        Father.__init__(self)
+        self.name="pqr"
+    def child(self):
+        print(f"child name is :{self.name}")
+
+chi=Child()
+chi.Grandfather()
+chi.Father()
+chi.Child()
+
+#Hierarchical Inheritence
+class Father():
+    def __init__(self):
+        self.fname="xyz"
+    def father(self):
+        print(f"father name is :{self.fname}")
+
+class Child1(Father):
+    def __init__(self):
+        Father.__init__(self)
+        self.name="pqr"
+    def child(self):
+        print(f"child name is :{self.name}")
+
+class Child2(Father):
+    def __init__(self):
+        Father.__init__(self)
+        self.name="abc"
+    def child2(self):
+        print(f"child name is :{self.name}")
+
+
+chi=Child1()
+chi.child()
+chi.father()
+
+chi11=Child2()
+chi11.child2()
+chi11.father()
+"""
+#Hybrid Inheritence
+class school:
+    def school(self):
+        print("this is  school class method")
+
+class student1(school):
+    def show1(self):
+        print("student1 method class")
+
+class student2(school):
+    def show2(self):
+        print("student2 method class")
+
+class student3(student1,school):
+    def show3(self):
+        student2.show2(self)
+        print("student3 method class")
+
+s=student3()
+s.school()
+s.show1()
+s.show3()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+
+
+        
+        
+
+
+

@@ -1,0 +1,49 @@
+"""#Exception Handling
+#Type Error
+try:
+    a=10
+    b="sumago"
+    c=a+b
+except TypeError:
+    print("do not add int and string")
+
+#Name Error
+try:
+    print("the value of z is",z)
+except NameError:
+    print("variable is not defined")
+
+#Zero division error
+try:
+    a=int(input("enter the first number"))
+    b=int(input("enter the second number"))
+
+    c=a/b
+except ZeroDivisionError:
+    print("do not divide by zero")
+except ValueError:
+    print("do not enter any symbol,character")
+else:
+    print("division is ",c)
+finally:
+    print("always executed")
+
+try:
+    l=[1,2,3,4]
+    print(l[5])
+except IndexError:
+    print("5 th index is not available")"""
+#Key Error
+try:
+    dict1={'name':"xyz",'address':"avc"}
+    print(dict1['city'])
+except KeyError:
+    print("does not include the key")
+
+    
+
+
+
+
+
+

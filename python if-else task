@@ -1,0 +1,192 @@
+"""#Question 1
+purchase_amt=int(input("enter the purchase amount:"))
+if purchase_amt>10000:
+    discount=purchase_amt/20
+    total=discount-purchase_amt
+    print("discount:",discount)
+    print("total:",total)
+elif purchase_amt>5000:
+    discount=purchase_amt/10
+    total=discount-purchase_amt
+    print("discount:",discount)
+    print("total:",total)
+elif purchase_amt>2000:
+    discount=purchase_amt/5
+    total=discount-purchase_amt
+    print("discount:",discount)
+    print("total:",total)
+else:
+    print("no discount")
+
+
+#Question 2
+unit=int(input("enter the unts"))
+
+if unit in range(100):
+       total=unit*5
+       print(total)
+elif unit in range(300):
+     total=unit*7
+     print(total)
+else:
+     total=unit*10
+     print(total)
+
+#Question 3
+exp=int(input("enter the experience"))
+if exp>10:
+      print("20% bonus")
+elif exp>5:
+      print("10% bonus")
+else:
+      print("5% bonus")
+
+#Question 4
+age=int(input("enter the age:"))
+salary=int(input("enter the salary:"))
+credit=int(input("enter the credit score:"))
+if age>=21 and salary>=25000 and credit>=700:
+    print("eligible")
+else:
+    print("not eligible")
+
+#Question 5
+age=int(input("enter the age"))
+if age<12:
+    print("ticket price is 100")
+elif age in range (60):
+    print("ticket price is 250")
+else:
+    print("ticket price is 150")
+
+#Question 6
+per=int(input("enter the percentage"))
+if per>=90:
+    print("full scholarship")
+elif per>=75:
+    print("50% scholarship")
+elif per>=60:
+    print("25% scholarship")
+else:
+    print("no scholarship")
+
+#Question 7
+username=input("enter the username")
+password=int(input("enter the password"))
+if username=='aditya' and password==12345:
+    print("login successfull")
+elif password!=12345:
+    print("invalid password")
+else:
+    print("user not found")
+
+#Question 8
+BMI=float(input("enter the BMI"))
+if BMI<18.5:
+    print("underweight")
+elif BMI>18.5 and BMI<24.9:
+    print("normal")
+elif BMI>24.9 and BMI<29.9:
+    print("overweight")
+else:
+    print("obese")
+
+#Question 9
+income=int(input("enter the annual income "))
+if income<=250000:
+    print("no tax")
+elif income in range(500000):
+    print("5% tax")
+elif income in range(1000000):
+    print("20% tax")
+else:
+    print("30% tax")
+
+#Question 10
+order=int(input("enter the order price"))
+if order>=1000:
+    print("free delivery")
+elif order>=500:
+    print("delivery charges is 50")
+else:
+    print("delivery charge is 100")"""
+
+
+
+
+#Librarary Management System
+# Dictionary to store accounts
+account = {}
+
+def create_account():
+    user = input("enter the username: ")
+    password = int(input("enter the password only numerical: "))
+    account[user] = {"password": password}
+    print("user account is successfully created")
+    booking(user)
+
+
+def register():
+    user1 = input("enter the username: ")
+    password = int(input("enter the password only numerical: "))
+
+    if user1 in member and member[user1]==password:
+        print("user name is not available. Try another!")
+        return
+    print("user account is successfully created")
+
+def booking(user):
+    while True:
+            print("Enter 1 for Book Issue ")
+            print("Enter 2 for Library fine for summit late book : ")
+            print("Enter 3 for check membership verification :")
+            print("Enter 4 for check maximum limit of book")
+            num=int(input("Enter your choice : "))
+            if num==1:
+                 issue(user)
+            elif num==2:
+                 fine(user)
+            elif num==3:
+                 membership(user)
+            elif num==4:
+                 limit(user)
+            else:
+                 print("Invalid choice")
+
+def issue():
+    book=input("Enter the book name for Issue : ")
+    if book in library 
+        if library[book]["copies"]>0:
+            print("Copies are avialable :")
+            copy=int(input("Enter the issue number of copy : "))
+            if copy<=library[book]["copies"]:
+                 library[book]["copies"] -= copy
+            else:
+                 print("Book is not avaliable in Library :")
+        else:
+             print("Book copies is not avaliable in Library :")
+    else:
+         print("Issue number is greater than copise")
+
+def fine():
+    money=(input("Enter the late days for fine"))
+    n1=money*10
+    print("Late days fine is",n1)
+
+
+
+
+library={}
+account={}
+member={"pratik":12345,"aditya":12345,"vijay":12345}
+print("enter 1 for create account")
+print("enter 2 for register member")
+choice=int(input("enter your choice"))
+if choice==1:
+    create_account()
+elif choice==2:
+    register()
+else:
+    print("invalid choice")
+
+

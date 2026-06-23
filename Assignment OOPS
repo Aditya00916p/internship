@@ -1,0 +1,125 @@
+class Product:
+    def __init__(self,product_id,product_name,price,category):
+        self.product_id=product_id
+        self.product_name=product_name
+        self.price=price
+        self.category=category
+        
+    def display_product(self):
+        print(f"Product id is:{self.product_id}")
+        print(f"Product name is:{self.product_name}")
+        print(f"Product price is:{self.price}")
+        print(f"Product category is:{self.category}")
+
+class cart_item:
+    def __init__(self,product,quantity):
+        self.product=product
+        self.quantity=quantity
+    def calculate_item_total(self):
+        return self.product.price * self.quantity
+
+class shopping_cart:
+    def __init__(self):
+        self.items=[]
+    def add_product(self,product,quantity):
+        self.items.append(cart_item(product,quantity))
+        print("Product added successfully!!!")
+    def remove_product(self):
+        pname = int(input("Enter Product name to remove: "))
+        for item in self.items:
+            if item.product.product_name == pname:
+                self.items.remove(item)
+                print("Product removed successfully!!!")
+            else:
+                print("product not found!!!")
+
+    def update_quantity(self):
+        pname = int(input("Enter Product name for update: "))
+        for item in self.items:
+            if item.product.product_id == pname:
+                qty = int(input("Enter new quantity: "))
+                item.quantity = qty
+                print("Quantity updated successfully!")
+            else:
+                print("Product not found!")
+    
+    def view_cart(self):
+        if len(self.items) == 0:
+            print("Cart is empty!")
+            return
+        print("\n** CART ITEMS **")
+        for item in self.items:
+            print("Product ID:", item.product.product_id)
+            print("Product Name:", item.product.product_name)
+            print("Price:", item.product.price)
+            print("Category:", item.product.category)
+            print("Quantity:", item.quantity)
+            print("Item Total:", item.calculate_item_total())
+            
+
+    def calculate_total(self):
+        total = 0
+        for item in self.items:
+            total += item.calculate_item_total()
+        return total
+
+    def apply_discount(self):
+        total = self.calculate_total()
+        if total > 10000:
+            discount = total * 0.15
+        elif total > 5000:
+            discount = total * 0.10
+        else:
+            discount = 0
+        return discount
+
+    def generate_invoice(self):
+        total = self.calculate_total()
+        discount = self.apply_discount()
+        final_amount = total - discount
+        print("\n * INVOICE * ")
+        for item in self.items:
+            print(item.product.product_name,
+                  "| Qty:", item.quantity,
+                  "| Total:", item.calculate_item_total())
+        print("\nSubtotal:", total)
+        print("Discount:", discount)
+        print("Final Amount:", final_amount)
+      
+cart = shopping_cart()
+
+while True:
+    print("\n****** SHOPPING CART MENU ******")
+    print("1. Add Product")
+    print("2. Remove Product")
+    print("3. Update Quantity")
+    print("4. View Cart")
+    print("5. Generate Invoice")
+    print("6. Exit")
+
+    ch = int(input("Enter your choice: "))
+    match ch:
+        case 1:
+            prid = int(input("Enter Product id: "))
+            pname = input("Enter Product name: ")
+            price = float(input("Enter Product Price: "))
+            category = input("Enter Product Category: ")
+            qty = int(input("Enter Quantity: "))
+            product = Product(prid, pname, price, category)
+            cart.add_product(product, qty)
+        case 2:
+            cart.remove_product()
+        case 3:
+            cart.update_quantity()
+        case 4:
+            cart.view_cart()
+        case 5:
+            cart.generate_invoice()
+        case 6:
+            print("Thank You!" 
+            "Visit Again!!")
+            break
+        case _:
+            print("Invalid Choice!")"""
+
+

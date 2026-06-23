@@ -1,0 +1,190 @@
+#Question 1
+num=int(input("enter a number:"))
+if num>0:
+    print("number is positive")
+else:
+    print("number is negative")
+
+
+#Question 2
+num=int(input("enter a number:"))
+if num%2==0:
+    print("number is  even")
+else:
+    print("number is  odd")
+
+
+#Question 3
+num=int(input("enter a number:"))
+if num%5==0:
+    print("divisible  by 5")
+else:
+    print("not divisible by 5")
+
+
+#Question 4
+age=int(input("enter the age"))
+if age>=18:
+    print("eligible to vote")
+else:
+    print("not eligible to vote")
+
+
+#Question 5
+num1=int(input("enter the first number"))
+num2=int(input("enter the second number"))
+if num1>num2:
+    print("num1 is greater")
+else:
+    print("num2 is greater")
+
+
+#Question 6
+num=int(input("enter a number:"))
+if num==0:
+    print("the number is zero")
+else:
+    print(" the  number is not zero ")
+
+
+#Question 7
+year=int(input("enter a year:"))
+if year%4==0 and year%100!=0:
+    print("the year is a leap year")
+else:
+    print("the year is not a leap year ")
+
+
+#Question 8
+vowel='a','e','i','o','u'
+char=input("enter the character:")
+if char=='a' or char=='e' or char=='i' or char=='o' or char=='u':
+    print("it is  vowel")
+else:
+    print("it is consonant")
+
+
+#Question 9
+num=int(input("enter a number:"))
+if num%2==0 and num%3==0:
+    print("number is divisible by 2 and 3 ")
+else:
+        print("number is not divisible by 2 and 3 ")
+
+
+#Question 10
+num=int(input("enter a number:"))
+if num%10==0:
+    print("divisible  by 10")
+else:
+    print("not divisible by 10")
+
+
+#Question 11
+num=int(input("enter the number "))
+if num>0:
+      print("the number is positive")
+elif num==0:
+    print("the number is zero")
+else:
+      print("the number is negative")
+
+
+#Question 12
+a=int(input("enter the num1:"))
+b=int(input("enter the num2:"))
+c=int(input("enter the num3:"))
+if a>=b and a>=c:
+    print("a is greater")
+elif b>=a and b>=c:
+    print("b is greater")
+else:
+    print("c is greater") 
+
+
+#Question 13
+marks=int(input("enter the marks of student:"))
+if marks>=85:
+    print("grade 1")
+elif marks>75 and marks<85:
+    print("grade 2")
+elif marks>50 and marks<75:
+    print("grade 3")
+else:
+    print("fail")
+
+
+#Question 14
+unit=int(input("enter the units slabs"))
+if unit<=120:
+    print("electricity bill is medium")
+elif unit<250:
+    print("electricity bill is high")
+else:
+    print("electricity bill is too high")
+
+
+#Question 15
+char=input("enter the character")
+if char.isupper():
+    print("character is in uppercase")
+elif char.islower():
+    print("character is in lowercase")
+elif char.isdigit():
+    print("character is in digit")
+else:
+    print("character is special symbol")
+
+
+#Question 16
+a=int(input("enter the first angle"))
+b=int(input("enter the second angle"))
+c=int(input("enter the third angle"))
+if a+b+c==180:
+    print("valid triangle")
+else:
+    print("invalid triangle")
+
+
+#Question 17
+angle=int(input("enter the angle"))
+if angle<90:
+    print("acute angle triangle")
+elif angle==90:
+    print("right angle triangle")
+elif angle>90:
+    print("obtuse angle triangle")
+else:
+    print("some other triangle")
+
+
+#Question 18
+num=int(input("enter the number "))
+if num%2==0 and num%3==0:
+    print("number is divisible by both")
+elif num%2==0:
+    print("number is divisible by 2")
+elif num%3==0:
+    print("number is divisible by 3")
+else:
+    print("none")
+
+
+#Question 19
+sal=int(input("enter the salary:"))
+service=int(input("enter the year of service:"))
+if sal>=50000 and service>5:
+    print("bonus is 20000")
+elif sal<50000 and service<5:
+    print("bonus is 10000")
+else:
+    print("no bonus")
+
+
+#Question 20
+cost=int(input("enter the cost price:"))
+sell=int(input("enter the selling price:"))
+if sell>cost:
+      print("profit")
+else:
+      print("loss")
